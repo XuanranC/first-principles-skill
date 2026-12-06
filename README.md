@@ -69,11 +69,13 @@
 ## 四、安装与使用
 
 ### 方式 1：直接让你的 AI 帮你装（最省心）
-直接把下面这句话发给你的 Codex、Claude Code 或 OpenClaw：
+直接把下面这句话发给你的 Codex、Claude Code、WorkBuddy 或 OpenClaw：
 
 ```text
 帮我安装这个 skill：https://github.com/XuanranC/first-principles-skill
 ```
+
+> **提示**：如果使用 WorkBuddy 等桌面工具安装时弹出「检测到批量删除操作」确认框，放心点**允许**即可（或不删也同样可用）——那只是工具在安装完成后自动清理刚下载的 `.git` 隐藏缓存文件夹，里面的 Git 版本碎文件数刚好超过了 50 个的默认提醒线，不会碰电脑里的任何其他文件。
 
 ### 方式 2：命令行一键安装
 ```bash
